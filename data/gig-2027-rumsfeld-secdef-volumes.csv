@@ -1,0 +1,13 @@
+box,date_start,date_end,naid,catalog_url,access,digital_object_status
+1,2001-01-03,2001-09-05,6689978,https://catalog.archives.gov/id/6689978,Open / unrestricted,No digital objects listed in NARA API as of 2026-12-26
+2,2001-09-05,2001-12-28,6691960,https://catalog.archives.gov/id/6691960,Open / unrestricted,No digital objects listed in NARA API as of 2026-12-26
+3,2002-01-03,2002-05-17,6692130,https://catalog.archives.gov/id/6692130,Open / unrestricted,No digital objects listed in NARA API as of 2026-12-26
+4,2002-05-18,2002-12-24,6692244,https://catalog.archives.gov/id/6692244,Open / unrestricted,No digital objects listed in NARA API as of 2026-12-26
+5,2003-01-03,2003-06-30,6692340,https://catalog.archives.gov/id/6692340,Open / unrestricted,No digital objects listed in NARA API as of 2026-12-26
+6,2003-07-01,2003-12-24,6693212,https://catalog.archives.gov/id/6693212,Open / unrestricted,No digital objects listed in NARA API as of 2026-12-26
+7,2004-01-02,2004-05-11,6693343,https://catalog.archives.gov/id/6693343,Open / unrestricted,No digital objects listed in NARA API as of 2026-12-26
+8,2004-05-12,2004-12-24,6693420,https://catalog.archives.gov/id/6693420,Open / unrestricted,No digital objects listed in NARA API as of 2026-12-26
+9,2005-01-04,2005-06-06,6693506,https://catalog.archives.gov/id/6693506,Open / unrestricted,No digital objects listed in NARA API as of 2026-12-26
+10,2005-06-07,2005-12-29,6693559,https://catalog.archives.gov/id/6693559,Open / unrestricted,No digital objects listed in NARA API as of 2026-12-26
+11,2006-01-02,2006-05-04,6693754,https://catalog.archives.gov/id/6693754,Open / unrestricted,No digital objects listed in NARA API as of 2026-12-26
+12,2006-05-05,2006-12-15,6693840,https://catalog.archives.gov/id/6693840,Open / unrestricted,No digital objects listed in NARA API as of 2026-12-26
