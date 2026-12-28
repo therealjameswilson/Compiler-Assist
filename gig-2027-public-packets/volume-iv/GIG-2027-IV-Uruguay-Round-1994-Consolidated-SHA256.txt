@@ -1,0 +1,4 @@
+5cfb49c274e3cb4d3e3ce2757d5045f7fa826a9bb09f24f180ca0318337b45a8  GIG-2027-IV-Uruguay-Round-1994-Consolidated-Annotation-Spine.docx
+9aaac2abc304300640291b72050d05618ae5ca6d26ac84fe340f2f8ed845c3c9  GIG-2027-IV-Uruguay-Round-1994-Consolidated-Chronology.xlsx
+e0253c349567577b51f6d5f5db110251eb277bb2f7df909f96ea316dc3e4c427  GIG-2027-IV-Uruguay-Round-1994-Consolidated-Chronology.csv
+d0d87974e43d8f1b1d60cf83e46d288cd4cdcf848c96a2f3b4653aff87c1e99b  GIG-2027-IV-Uruguay-Round-1994-Consolidated-Packets.pdf
