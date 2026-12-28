@@ -1,0 +1,4 @@
+632187ddccca71de75a36adf91b3baf523d72ada285af8f7b96877acdd8b8313  GIG-2027-XXX-Paris-Oil-Consolidated-Annotation-Spine.docx
+fefc50a609981c4ff4e28a9ed86e83a09300aaf7820d61d6fc69d5f0ec5fb0b8  GIG-2027-XXX-Paris-Oil-Consolidated-Chronology.xlsx
+d037ca97b69b180e760ef5251d6e6d6c3efd9cacea6205d091c93d4bbc4c2b19  GIG-2027-XXX-Paris-Oil-Consolidated-Chronology.csv
+7f692d08353b6bbdf14ce6f66afdc72d21e4234638517cef985053b7094bab92  GIG-2027-XXX-Paris-Oil-Consolidated-Packets.pdf
